@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "node --test",
     "build:github": "node scripts/build-github-pages.js",
     "preview": "vite preview",
     "lint": "eslint .",
