@@ -1,0 +1,95 @@
+/* Premium automotive palette */
+:root{
+  --brand-deep-black:#101010;
+  --brand-charcoal:#191919;
+  --brand-dark-grey:#292929;
+  --brand-medium-grey:#777777;
+  --brand-light-grey:#F3F3F3;
+  --brand-orange:#F47721;
+  --brand-white:#FFFFFF;
+  --ink:var(--brand-deep-black);
+  --muted:var(--brand-medium-grey);
+  --teal:var(--brand-charcoal);
+  --teal2:var(--brand-dark-grey);
+  --cream:var(--brand-light-grey);
+  --paper:var(--brand-white);
+  --gold:var(--brand-orange);
+  --line:color-mix(in srgb,var(--brand-medium-grey) 20%,var(--brand-white));
+}
+:root{
+  --ink:var(--brand-light-grey);
+  --muted:var(--brand-medium-grey);
+  --teal:var(--brand-deep-black);
+  --teal2:var(--brand-charcoal);
+  --cream:var(--brand-charcoal);
+  --paper:var(--brand-deep-black);
+  --line:var(--brand-dark-grey);
+}
+body{background:var(--paper);color:var(--ink)}
+.topline{background:var(--brand-charcoal);color:var(--brand-light-grey)}
+.topline strong{color:var(--brand-orange)}
+.header{background:var(--brand-deep-black);color:var(--brand-white)}
+.header .nav{background:var(--brand-deep-black);color:var(--brand-white)}
+.header .menu-toggle,.header .nav-call{color:var(--brand-white)!important}
+.header .nav>a:not(.btn):hover,.header .nav>a:not(.btn):focus-visible,.header .nav>a[aria-current="page"]{color:var(--brand-orange)!important}
+.nav{box-shadow:0 12px 20px #0003}
+.btn{background:var(--brand-orange);border-color:var(--brand-orange);border-radius:4px;color:var(--brand-white)}
+.btn:hover{background:var(--brand-charcoal);border-color:var(--brand-charcoal);color:var(--brand-white)}
+.btn span{color:inherit}
+.btn-outline{background:var(--brand-charcoal);border-color:var(--brand-charcoal);color:var(--brand-white)}
+.btn-outline:hover{background:var(--brand-dark-grey);border-color:var(--brand-dark-grey);color:var(--brand-white)}
+.btn-ghost{background:transparent;border-color:var(--brand-white);color:var(--brand-white)}
+.btn-ghost:hover{background:var(--brand-white);color:var(--brand-deep-black)}
+.hero{background:var(--brand-deep-black);color:var(--brand-white)}
+.hero-shade{background:linear-gradient(90deg,rgba(16,16,16,.86),rgba(16,16,16,.48) 48%,rgba(16,16,16,.08)),linear-gradient(0deg,rgba(16,16,16,.3),transparent 30%)}
+.hero h1 em,.page-hero h1 em,.section h2 em,.story-copy h2 em,.cta-band h2 em,.detail-info h1 em,.admin-box h1 em{color:var(--brand-orange)}
+.eyebrow{color:var(--brand-medium-grey)}
+.light-eyebrow,.hero-link,.hero-caption,.hero-side{color:var(--brand-light-grey)}
+.hero-content>p,.page-hero p{color:var(--brand-light-grey)}
+.section h2 em,.faq-title h2 em,.detail-features h2 em,.text-link span{color:var(--brand-orange)}
+.icon,.contact-details small,.contact-layout .eyebrow,.values>div>span,.contact-icon-wrap,.contact-social .instagram-icon,.review-stars,.gallery-figure figcaption small{color:var(--brand-orange)}
+.services-section,.faq-preview,.values,.detail-hero{background:var(--cream);color:var(--ink)}
+.service-card,.review-card{background:var(--paper);color:var(--ink);border-color:var(--line)}
+.service-card{box-shadow:0 8px 26px color-mix(in srgb,var(--brand-deep-black) 8%,transparent)}
+.service-card:hover{box-shadow:0 15px 34px color-mix(in srgb,var(--brand-deep-black) 14%,transparent)}
+.service-copy,.review-card blockquote{color:var(--ink)}
+.service-copy p,.review-author span,.review-author small,.faq-title p,.faq-list details p,.values p,.detail-info>p:not(.lead){color:var(--muted)}
+.story-band,.cta-band{background:var(--brand-charcoal);color:var(--brand-white)}
+.story-copy p{color:var(--brand-light-grey)}
+.section h2:after,.story-copy h2:after,.cta-band h2:after,.detail-info h1:after{background:var(--brand-orange)}
+.page-hero{background:linear-gradient(90deg,rgba(16,16,16,.9),rgba(16,16,16,.56) 65%,rgba(16,16,16,.24)),var(--page-image) center 55%/cover;color:var(--brand-white)}
+.gallery-page-grid{background:var(--brand-charcoal)}
+.gallery-figure,.gallery-item{background:var(--brand-charcoal)}
+.gallery-figure{border:1px solid var(--brand-dark-grey)}
+.gallery-figure:hover{border-color:var(--brand-orange)}
+.contact-layout{background:var(--brand-charcoal);color:var(--brand-white)}
+.contact-layout h2,.contact-layout h3,.contact-layout .contact-details p,.contact-layout .contact-details a:not(:hover){color:var(--brand-white)}
+.contact-layout .contact-details small{color:var(--brand-orange)}
+.contact-layout .contact-details>div>a{border-color:var(--brand-orange)}
+.contact-layout .form-card{background:var(--brand-dark-grey);color:var(--brand-white);border:1px solid color-mix(in srgb,var(--brand-medium-grey) 35%,transparent)}
+.contact-layout .form-card label{color:var(--brand-light-grey)}
+.contact-layout .contact-form input,.contact-layout .contact-form select,.contact-layout .contact-form textarea{background:var(--brand-white);color:var(--brand-deep-black);border-color:var(--brand-light-grey)}
+.contact-layout .contact-form input:focus,.contact-layout .contact-form select:focus,.contact-layout .contact-form textarea:focus{border-color:var(--brand-orange)}
+.contact-icon-wrap{background:color-mix(in srgb,var(--brand-orange) 12%,var(--brand-charcoal));border-color:color-mix(in srgb,var(--brand-orange) 45%,var(--brand-charcoal))}
+.contact-icon{stroke:currentColor}
+.footer{background:var(--brand-deep-black);color:var(--brand-white)}
+.footer p,.footer-bottom,.brand.light small{color:var(--brand-medium-grey)}
+.footer h4,.footer-top>div:not(:first-child)>a,.footer-top>div:not(:first-child)>span{color:var(--brand-light-grey)}
+.footer a:hover{color:var(--brand-orange)}
+.footer-bottom{border-color:color-mix(in srgb,var(--brand-medium-grey) 35%,transparent)}
+.brand-mark{background:var(--brand-orange)}
+.brand.light .brand-mark{color:var(--brand-white)}
+.form-card,.booking-tip{background:var(--cream);color:var(--ink)}
+.contact-form label,.admin-box label,.admin-dialog label{color:var(--ink)}
+.contact-form input,.contact-form select,.contact-form textarea,.admin-box input,.admin-dialog input,.admin-dialog textarea,.admin-dialog select,.admin-main input{background:var(--brand-white);color:var(--brand-deep-black);border-color:var(--line)}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus,.admin-box input:focus,.admin-dialog input:focus,.admin-dialog textarea:focus{border-color:var(--brand-orange)}
+:root .contact-form input,:root .contact-form select,:root .contact-form textarea,:root .admin-box input,:root .admin-dialog input,:root .admin-dialog textarea,:root .admin-dialog select,:root .admin-main input{background:var(--brand-charcoal);color:var(--brand-white);border-color:var(--brand-dark-grey)}
+:root .contact-layout .contact-form input,:root .contact-layout .contact-form select,:root .contact-layout .contact-form textarea{background:var(--brand-white);color:var(--brand-deep-black);border-color:var(--brand-light-grey)}
+:root .contact-layout .form-card{background:var(--brand-dark-grey);color:var(--brand-white)}
+:root .service-card,:root .review-card,:root .admin-box,:root .admin-dialog,:root .dash-panel,:root .dash-stats>div{background:var(--brand-charcoal);color:var(--brand-light-grey);border-color:var(--brand-dark-grey)}
+:root .detail-info .lead,:root .contact-details p,:root .about-split .lead{color:var(--brand-light-grey)}
+:root .contact-details>div>a,:root .service-price{color:var(--brand-orange)}
+@media(prefers-reduced-motion:no-preference){.gallery-figure img{transition:transform .45s ease}.gallery-figure:hover img{transform:scale(1.025)}}
+@media(max-width:700px){.header .nav{background:var(--brand-deep-black)}.header .nav>a:not(.btn){color:var(--brand-white)}}
+:root{--muted:var(--brand-light-grey)}
+

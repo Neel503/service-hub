@@ -1,0 +1,5 @@
+/* Owner name above the published business phone number. */
+.contact-owner{display:block;font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.08em;color:#FFFFFF;margin:7px 0 -4px}.footer .footer-contact-owner{font-size:10px;color:#FFFFFF;margin:4px 0 -4px}.legal-contact{margin-top:0}
+
+/* Loader wheel placement follows the SVG wheel-arch centers. */
+.intro-wheel{transform-box:view-box;animation:intro-wheel-spin 1.15s linear infinite}.intro-wheel-rear{transform-origin:61px 79px}.intro-wheel-front{transform-origin:177px 79px}.intro-wheel-spoke{fill:none;stroke:#F47721;stroke-width:1.5;stroke-linecap:round}@keyframes intro-wheel-spin{to{transform:rotate(360deg)}}

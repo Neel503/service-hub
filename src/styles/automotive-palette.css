@@ -1,0 +1,8 @@
+/* Header-only Sawariya logo fit: clips transparent canvas padding, not artwork. */
+.header-brand{width:184px;height:76px;flex:0 0 auto;gap:0;position:relative;overflow:hidden;letter-spacing:0;background:transparent;border-radius:4px}
+.header-logo-frame{display:block;position:relative;width:100%;height:100%;overflow:hidden;background:transparent;border:0;flex:none}
+.header-logo{position:absolute;left:50%;top:calc(50% + 3px);transform:translate(-50%,-50%);display:block;width:238px;height:auto;max-width:none;object-fit:contain;object-position:center}
+:root .header-logo{filter:drop-shadow(0 0 1px rgba(255,255,255,.65))}
+@media(max-width:1000px){.header-brand{width:160px;height:68px;background:transparent}.header-logo{width:210px;top:calc(50% + 3px)}}
+@media(max-width:700px){.header-brand{width:146px;height:62px;background:transparent}.header-logo{width:189px;top:calc(50% + 3px)}}
+@media(max-width:390px){.header-brand{width:130px;height:56px;background:transparent}.header-logo{width:168px;top:calc(50% + 3px)}}

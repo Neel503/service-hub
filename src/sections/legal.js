@@ -1,0 +1,12 @@
+// Section module. Markup and behavior are kept together for easy editing.
+export function createLegalSections(context) {
+  const { pageHero, CONTACT_PERSON, btn } = context;
+function legal(type) {
+  const privacy = type === "privacy", title = privacy ? "Privacy policy" : "Terms & conditions";
+  return `${pageHero("A FEW USEFUL DETAILS", title + ".", "Plain language information about using our website and getting in touch.", "photo-1492144534655-ae79c964c9d7")}<article class="section legal"><div class="eyebrow">LAST UPDATED \xB7 ${(/* @__PURE__ */ new Date()).toLocaleDateString("en-IN", { month: "long", year: "numeric" })}</div>${privacy ? `<h2>Your information,<br/><em>treated with care.</em></h2><h3>Information you share</h3><p>When you prepare an appointment request or enquiry, the website places the details you entered into a WhatsApp message addressed to our business. The message is sent only if you press Send in WhatsApp. This website does not store appointment or enquiry form submissions.</p><h3>How information is handled</h3><p>WhatsApp appointment requests and enquiries are not stored by this website. WhatsApp\u2019s own privacy practices apply after you open the chat. We do not sell your personal information.</p><h3>Contact</h3><p>For questions about your information, call:</p><p class="legal-contact"><strong class="contact-owner">${CONTACT_PERSON}</strong><br/>+91 99299 37260</p><p>Message us on WhatsApp, or follow our Instagram profile.</p>` : `<h2>Clear terms,<br/><em>good service.</em></h2><h3>Website information</h3><p>This website shares general information about our automotive services. Service details and availability may change. Please contact our team to discuss your specific vehicle and requirements.</p><h3>Appointment requests</h3><p>The form opens a prefilled WhatsApp message. A request is sent only after you press Send in WhatsApp. Submitting a request is not a confirmed booking; our team will contact you to confirm availability.</p><h3>Using this website</h3><p>Please provide accurate information when contacting us and use this site lawfully. For questions, send an enquiry through the contact page.</p>`}</article>`;
+}
+function notFound() {
+  return `${pageHero("PAGE NOT FOUND", "This road\nends here.", "The page you were looking for has taken another turn. Let\u2019s get you back on track.")}<section class="section center">${btn("/", "Back to home")}</section>`;
+}
+  return { legal, notFound };
+}

@@ -1,0 +1,44 @@
+/* Final premium light/dark palette */
+:root{color-scheme:light;--brand-deep-black:#101010;--brand-charcoal:#1B1B1B;--brand-dark-grey:#303030;--brand-medium-grey:#777777;--brand-light-grey:#F1F1F1;--brand-orange:#F47721;--brand-white:#FFFFFF;--brand-orange-hover:#DF6415;--ink:var(--brand-deep-black);--muted:var(--brand-medium-grey);--teal:var(--brand-charcoal);--teal2:var(--brand-dark-grey);--cream:var(--brand-light-grey);--paper:var(--brand-white);--gold:var(--brand-orange);--line:#E5E5E5}
+:root{color-scheme:dark;--ink:var(--brand-light-grey);--muted:#C4C4C4;--teal:var(--brand-deep-black);--teal2:var(--brand-dark-grey);--cream:var(--brand-charcoal);--paper:var(--brand-deep-black);--gold:var(--brand-orange);--line:var(--brand-dark-grey)}
+body{background:var(--paper);color:var(--ink)}
+.topline{background:var(--brand-deep-black);color:var(--brand-white)}
+.header{background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line);transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+.nav{color:var(--muted)}
+.nav>a:not(.btn):hover,.nav>a[aria-current="page"]{color:var(--brand-orange)}
+.nav-call{color:var(--ink)}
+.btn{background:var(--brand-orange);border-color:var(--brand-orange);color:var(--brand-white)}
+.btn:hover{background:var(--brand-orange-hover);border-color:var(--brand-orange-hover);color:var(--brand-white)}
+.btn-outline{background:transparent;border-color:var(--brand-orange);color:var(--brand-orange)}
+.btn-ghost{background:transparent;border-color:#FFFFFFA8;color:var(--brand-white)}
+.btn span,.hero h1 em,.page-hero h1 em,.section h2 em,.story-copy h2 em,.cta-band h2 em,.detail-info h1 em,.admin-box h1 em,.section h2 em,.faq-title h2 em,.detail-features h2 em{color:var(--brand-orange)}
+.services-section,.faq-preview,.values,.detail-hero,.form-card,.booking-tip,.admin-login{background:var(--cream);color:var(--ink)}
+.service-card,.review-card,.admin-box,.admin-dialog,.dash-panel,.dash-stats>div,.review-card{background:var(--paper);color:var(--ink);border-color:var(--line);transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+.service-image,.gallery-item,.gallery-figure,.detail-photo{background:var(--cream)}
+.contact-form label,.admin-box label,.admin-dialog label{color:var(--muted)}
+.contact-form input,.contact-form select,.contact-form textarea,.admin-box input,.admin-dialog input,.admin-dialog textarea,.admin-dialog select,.admin-main input{background:var(--paper);color:var(--ink);border-color:var(--line)}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus,.admin-box input:focus,.admin-dialog input:focus,.admin-dialog textarea:focus{border-color:var(--brand-orange)}
+.contact-details p,.about-split .lead,.detail-info .lead{color:var(--muted)}
+.contact-details>div>a,.service-price{color:var(--brand-orange)}
+.story-band,.cta-band,.footer{background:var(--brand-deep-black);color:var(--brand-white)}
+.footer p,.footer-bottom{color:#C4C4C4}
+.footer-top>div:not(:first-child)>a,.footer-top>div:not(:first-child)>span{color:var(--brand-light-grey)}
+.footer h4,.footer a:hover{color:var(--brand-orange)}
+.admin-shell{background:var(--paper);color:var(--ink)}
+.admin-sidebar{background:var(--brand-charcoal);color:var(--brand-white)}
+.admin-main,.admin-topbar{color:var(--ink)}
+.sidebar-label,.side-link{color:#D0D0D0}
+.side-link.active,.side-link:hover{background:#FFFFFF17;color:var(--brand-white)}
+.table-wrap table,.admin-main table{color:var(--ink)}
+.live-pill{color:var(--ink);background:var(--cream)}
+.header-logo-frame{background:transparent;border:0}
+.header-logo{object-fit:contain}
+:root .admin-shell{background:var(--brand-deep-black)}
+:root .admin-main input,:root .admin-main select,:root .admin-main textarea,:root .admin-dialog input,:root .admin-dialog select,:root .admin-dialog textarea{background:var(--brand-charcoal);color:var(--brand-light-grey);border-color:var(--brand-dark-grey)}
+:root .contact-form input,:root .contact-form select,:root .contact-form textarea{background:var(--brand-charcoal);color:var(--brand-light-grey);border-color:var(--brand-dark-grey)}
+:root .setup-notice,:root .booking-tip,:root .form-card{background:var(--brand-charcoal);color:var(--brand-light-grey)}
+:root .faq-list details,:root .values>div,:root .detail-features li{border-color:var(--brand-dark-grey)}
+:root .footer{background:var(--brand-deep-black);color:var(--brand-light-grey)}
+@media(max-width:700px){.header .nav{background:var(--paper);border:1px solid var(--line);box-shadow:0 14px 30px #0002}.header .nav>a:not(.btn){color:var(--ink)}.header .nav .btn{color:var(--brand-white)}}
+@media(prefers-reduced-motion:reduce){body,.header,.service-card,.review-card,.admin-box,.admin-dialog,.dash-panel,.dash-stats>div{transition:none!important}}
+

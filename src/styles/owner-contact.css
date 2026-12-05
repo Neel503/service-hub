@@ -1,0 +1,37 @@
+/* Fixed premium automotive palette */
+:root{color-scheme:light;--brand-deep-black:#101010;--brand-charcoal:#1B1B1B;--brand-dark-grey:#303030;--brand-medium-grey:#777777;--brand-soft-grey:#E5E5E5;--brand-light-grey:#F3F3F3;--brand-orange:#F47721;--brand-orange-hover:#DF6415;--brand-white:#FFFFFF;--ink:var(--brand-deep-black);--muted:var(--brand-medium-grey);--teal:var(--brand-deep-black);--teal2:var(--brand-dark-grey);--cream:var(--brand-light-grey);--paper:var(--brand-white);--gold:var(--brand-orange);--line:var(--brand-soft-grey)}
+body{background:var(--brand-white);color:var(--brand-deep-black)}
+:root .header,:root .header .nav{background:var(--brand-deep-black);color:var(--brand-white)}
+.header{border-color:var(--brand-dark-grey)}
+.nav{color:var(--brand-light-grey)}
+.nav-call,.header .nav>a:not(.btn){color:var(--brand-white)}
+.header .nav>a:not(.btn):hover,.header .nav>a:not(.btn):focus-visible,.header .nav>a[aria-current="page"]{color:var(--brand-orange)!important}
+.hero,.story-band,.cta-band,.footer{background-color:var(--brand-deep-black);color:var(--brand-white)}
+.hero-shade{background:linear-gradient(90deg,rgba(16,16,16,.84),rgba(16,16,16,.50) 48%,rgba(16,16,16,.08)),linear-gradient(0deg,rgba(16,16,16,.28),transparent 28%)}
+.intro,.about-split,.gallery-peek,.gallery-page-grid,.legal{background:var(--brand-white);color:var(--brand-deep-black)}
+.services-section,.faq-preview,.values,.detail-hero,.admin-login{background:var(--brand-light-grey);color:var(--brand-deep-black)}
+:root .service-card,:root .review-card,:root .gallery-figure,:root .admin-box,:root .admin-dialog,:root .dash-panel,:root .dash-stats>div{background:var(--brand-white);color:var(--brand-deep-black);border-color:var(--brand-soft-grey)}
+.service-card{box-shadow:0 10px 28px #10101012}
+.gallery-item{background:var(--brand-dark-grey)}
+.gallery-item:after{background:linear-gradient(transparent,rgba(16,16,16,.68))}
+.service-copy p,.faq-title p,.faq-list details p,.values p,.legal p,.detail-info>p:not(.lead){color:var(--brand-medium-grey)}
+.contact-section{background:var(--brand-charcoal);color:var(--brand-white)}
+:root .contact-section .contact-details p,:root .contact-section .contact-form label,:root .contact-section .eyebrow{color:var(--brand-light-grey)}
+:root .contact-section .contact-form input,:root .contact-section .contact-form select,:root .contact-section .contact-form textarea{background:var(--brand-dark-grey);color:var(--brand-white);border-color:#777777}
+:root .contact-section .contact-form input::placeholder,:root .contact-section .contact-form textarea::placeholder{color:#C4C4C4}
+:root .form-card{background:var(--brand-light-grey);color:var(--brand-deep-black)}
+:root .form-card .contact-form label{color:var(--brand-deep-black)}
+:root .form-card .contact-form input,:root .form-card .contact-form select,:root .form-card .contact-form textarea{background:var(--brand-white);color:var(--brand-deep-black);border-color:var(--brand-soft-grey)}
+:root .contact-form input,:root .contact-form select,:root .contact-form textarea,:root .admin-box input,:root .admin-dialog input,:root .admin-dialog select,:root .admin-dialog textarea,:root .admin-main input,:root .admin-main select,:root .admin-main textarea{background:var(--brand-white);color:var(--brand-deep-black);border-color:var(--brand-soft-grey)}
+:root .admin-shell{background:var(--brand-light-grey);color:var(--brand-deep-black)}
+.admin-sidebar{background:var(--brand-deep-black);color:var(--brand-white)}
+.admin-main,.admin-topbar{color:var(--brand-deep-black)}
+.side-link{color:var(--brand-light-grey)}
+.footer p,.footer-bottom,.footer-top>div:not(:first-child)>a,.footer-top>div:not(:first-child)>span{color:var(--brand-light-grey)}
+.footer h4,.footer a:hover,.review-stars{color:var(--brand-orange)}
+.btn{background:var(--brand-orange);border-color:var(--brand-orange);color:var(--brand-white)}
+.btn:hover{background:var(--brand-orange-hover);border-color:var(--brand-orange-hover);color:var(--brand-white)}
+.btn-outline{background:transparent;border-color:var(--brand-orange);color:var(--brand-orange)}
+.btn-ghost{background:transparent;border-color:var(--brand-light-grey);color:var(--brand-white)}
+@media(max-width:700px){.header .nav{background:var(--brand-deep-black);border-color:var(--brand-dark-grey)}.header .nav>a:not(.btn){color:var(--brand-white)}}
+

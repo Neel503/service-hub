@@ -1,0 +1,52 @@
+/* Theme, service image, and contact refinements */
+:root{color-scheme:light;--ink:#101010;--muted:#777777;--teal:#191919;--teal2:#292929;--cream:#F3F3F3;--paper:#FFFFFF;--gold:#F47721;--line:#F3F3F3;transition:background-color .25s,color .25s}
+:root{color-scheme:dark;--ink:#F3F3F3;--muted:#F3F3F3;--teal:#191919;--teal2:#292929;--cream:#191919;--paper:#191919;--gold:#F47721;--line:#292929}
+body,.header,.nav,.service-card,.service-copy,.services-section,.faq-preview,.values,.detail-hero,.form-card,.booking-tip,.contact-form input,.contact-form select,.contact-form textarea,.footer,.admin-box,.admin-dialog{transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+:root body,:root .header,:root .nav{background-color:var(--paper);color:var(--ink)}
+:root .nav{color:#F3F3F3}
+:root .services-section,:root .faq-preview,:root .values,:root .detail-hero,:root .form-card,:root .booking-tip,:root .admin-login{background:var(--cream);color:var(--ink)}
+:root .service-card,:root .admin-box,:root .admin-dialog,:root .dash-panel,:root .dash-stats>div{background:var(--paper);color:var(--ink);border-color:var(--line)}
+:root .contact-details p,:root .about-split .lead,:root .detail-info .lead{color:#F3F3F3}
+:root .contact-form label,:root .admin-box label,:root .admin-dialog label{color:#F3F3F3}
+:root .contact-form input,:root .contact-form select,:root .contact-form textarea,:root .admin-box input,:root .admin-dialog input,:root .admin-dialog textarea,:root .admin-dialog select{background:#191919;color:var(--ink);border-color:var(--line)}
+:root .faq-list details,:root .values>div,:root .detail-features li{border-color:var(--line)}
+:root .contact-details>div>a{color:#F47721}
+.service-card{overflow:hidden;border-radius:5px;box-shadow:0 6px 24px #1010100a}
+.service-image{height:220px;border-radius:5px 5px 0 0}
+.service-image img{object-fit:cover;aspect-ratio:16/10}
+.service-copy{min-height:180px}
+.service-whatsapp{display:none!important}
+.contact-details{gap:28px 22px}
+.contact-details p{font-size:14px;line-height:1.55}
+.contact-value{display:flex;align-items:center;gap:11px}
+.contact-icon-wrap{display:inline-grid;place-items:center;flex:none;width:29px;height:29px;color:#F47721}
+.contact-icon{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.contact-icon.whatsapp-icon{stroke-width:1.5}
+.contact-details .contact-wide .contact-value{align-items:flex-start}
+.contact-details .contact-wide .contact-icon-wrap{margin-top:2px}
+.contact-details>div>a{font-size:12px}
+@media(max-width:700px){contact-details{gap:22px 14px}.contact-details p{font-size:12px}.contact-icon-wrap{width:26px;height:26px}.contact-icon{width:22px;height:22px}.service-image{height:175px}.service-copy{min-height:185px}.floating-contact{background:color-mix(in srgb,var(--paper) 93%,transparent);border-color:var(--line)}.float-call{background:var(--cream);color:var(--ink)}}
+:root .footer{background:#101010;color:#F3F3F3}
+:root{color-scheme:light;--ink:#101010;--muted:#777777;--teal:#101010;--teal2:#292929;--cream:#F3F3F3;--paper:#FFFFFF;--gold:#F47721;--line:#F3F3F3}
+:root{color-scheme:dark;--ink:#F3F3F3;--muted:#777777;--teal:#101010;--teal2:#292929;--cream:#191919;--paper:#101010;--gold:#F47721;--line:#292929}
+:root .footer{background:#101010;color:#F3F3F3}
+:root .contact-details p,:root .about-split .lead,:root .detail-info .lead{color:#F3F3F3}
+:root .contact-details>div>a{color:#F47721}
+:root .contact-form label,:root .admin-box label,:root .admin-dialog label{color:#F3F3F3}
+:root .contact-form input,:root .contact-form select,:root .contact-form textarea,:root .admin-box input,:root .admin-dialog input,:root .admin-dialog textarea,:root .admin-dialog select{background:#191919;color:var(--ink);border-color:var(--line)}
+:root .dash-panel,:root .dash-stats>div{background:var(--paper);color:var(--ink);border-color:var(--line)}
+.eyebrow{color:#F47721}
+.section h2 em,.faq-title h2 em,.detail-features h2 em,.text-link span{color:var(--gold)}
+.service-card{border:1px solid color-mix(in srgb,var(--line) 75%,transparent);box-shadow:0 12px 35px color-mix(in srgb,var(--teal) 9%,transparent);transition:transform .32s ease,box-shadow .32s ease,background-color .25s ease}
+.service-card:hover{transform:translateY(-5px);box-shadow:0 20px 46px color-mix(in srgb,var(--teal) 17%,transparent)}
+.service-image,.service-image img{aspect-ratio:3/2}
+.service-image{height:auto;min-height:180px}
+.service-image img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.contact-icon-wrap{background:color-mix(in srgb,var(--teal) 9%,var(--paper));border:1px solid color-mix(in srgb,var(--gold) 48%,var(--line));border-radius:50%;width:40px;height:40px;color:var(--teal)}
+:root .contact-icon-wrap{color:#F47721;background:#292929}
+.contact-icon{width:25px;height:25px}
+.contact-social{display:inline-flex;align-items:center;gap:10px}
+.contact-social .instagram-icon{width:22px;height:22px;color:var(--teal)}
+:root .contact-social .instagram-icon{color:#F47721}
+.contact-address{color:inherit!important;max-width:470px}
+.contact-details p{font-size:14px;line-height:1.6}

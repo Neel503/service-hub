@@ -1,0 +1,9 @@
+@media(max-width:700px){.admin-user-tools{gap:7px}.admin-user-tools>span{display:none}.admin-filters{align-items:stretch;flex-direction:column}.admin-filters input,.admin-filters select{width:100%;min-width:0}.review-grid{grid-template-columns:1fr}.profile-panel>p{align-items:flex-start;flex-direction:column;gap:3px}.profile-panel>p b{min-width:0}}
+.admin-sidebar{background:var(--teal)}
+.admin-shell{background:var(--cream)}
+.dash-panel,.dash-stats>div{background:var(--paper);border-color:var(--line);color:var(--ink)}
+.admin-topbar{border-color:var(--line);color:var(--muted)}
+.admin-data-table td{border-color:var(--line)}
+.admin-data-table select{background:var(--paper);color:var(--ink);border-color:var(--line)}
+.admin-warning{background:color-mix(in srgb,var(--gold) 20%,var(--paper));border-color:var(--gold);color:var(--ink)}
+
